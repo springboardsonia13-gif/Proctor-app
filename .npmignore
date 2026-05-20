@@ -1,0 +1,55 @@
+# Development files
+.next
+node_modules
+.git
+.gitignore
+.env
+.env.local
+.env.*.local
+
+# Testing
+.jest
+coverage
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation
+docs
+CLAUDE.md
+AGENTS.md
+.instructions.md
+
+# Build artifacts
+dist
+build
+*.tgz
+
+# Source maps
+*.map
+
+# Example/demo files
+examples
+demo
+
+# Config
+eslint.config.mjs
+postcss.config.mjs
+next.config.ts
+tsconfig.json
+
+# Root files
+README.md
+README_NPM.md
+.npmignore
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
